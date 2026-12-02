@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="content">
+        <div class="image-container">
+            <img src="image/mercedes.jpg" alt="mercedes">
+            <h1 id="image-logo">Aceuuu</h1>
+            <h3 class="image-text2">Creating memories,<br>
+                Capturing moments
+            </h3>
+        </div>
+
+        <div class="form-container">
+            <div class="dummy-text">
+                <h1 class="remote-text">Sign Up</h1>
+            </div>
+
+            <form action="#">
+                <div class="form-right">
+                    <p class="form-title">Get Started!</p>
+                    <div class="input">
+                        <label for="first-name">First Name</label>
+                        <input type="text" name="first-name" id="first-name" required>
+                    </div>
+
+                    <div class="input">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" name="last-name" id="last-name" required>
+                    </div>
+
+                    <div class="input">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" required>
+                    </div>
+
+                    <div class="input">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" name="phone" id="phone" required>
+                    </div>
+
+                    <div class="input">
+                        <label for="password">Password</label>
+                        <input type="password" name="password" id="password" minlength="9" maxlength="9" required>
+                    </div>
+
+                    <div class="input">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" name="confirm-password" id="confirm-password" minlength="9" maxlength="9"
+                            required>
+                    </div>
+                </div>
+
+                <div class="left-button">
+                    <button type="submit">Create Account</button>
+                </div>
+            </form>
+
+            <div class="log-in">
+                <p>Already have an account?</p>
+                <a href="#"> <span class="span-login">LOG IN</span></a>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

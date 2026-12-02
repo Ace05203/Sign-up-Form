@@ -1,0 +1,227 @@
+:root {
+    --primary-color: white;
+    --font-size: 20px;
+    --background-color: rgb(16, 16, 29);
+}
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Orbitron", Arial, Helvetica, sans-serif ;
+    color: var(--primary-color);
+}
+body {
+    background-color: rgb(16, 16, 29);
+}
+.image-container img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+.content {
+    display: flex;
+    flex-flow: row nowrap;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* left side*/
+
+.image-container {
+    position: relative;
+    width: 40%;
+    height: 100vh;
+    flex-shrink: 0;
+}
+#image-logo {
+    position: absolute;
+    font-family: "Science Gothic";
+    top: 1.2rem;
+    left: 3.5rem;
+    transform: translate(-50%, -50%);
+
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+.image-text2 {
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    white-space: nowrap;
+    color: var(--primary-color);
+    font-size: 27px;
+}
+h1 {
+    color: var(--primary-color);
+}
+
+/* right side */
+
+.form-container {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+.input {
+    color: var(--primary-color);
+}
+.dummy-text {
+    font-weight: 500;
+    width: 90%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 25px;
+}
+.remote-text {
+    color: var(--primary-color);
+    margin: 40px 0 80px;
+}
+
+/* form */
+
+.form-right {
+    background-color: var(--background-color);
+    box-shadow: 0 10px 20px -2px rgba(65, 65, 65, 0.37);
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+
+    padding: 25px;
+}   
+.input {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    opacity: 0.7;
+    gap: 5px;
+}
+.form-title {
+    grid-column: 1 / -1;
+    font-size: 1.2rem;
+}
+
+input {
+    width: 100%;
+    height: 25px;
+    background-color: rgb(2, 2, 2);
+    border: 1px solid rgb(77, 77, 77);
+    border-radius: 3px;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid var(--primary-color);
+}
+
+button {
+    background-color: rgba(0, 0, 0, 0);
+    color: var(--primary-color);
+    font-weight: 700;
+    font-size: 1.2em;
+
+}
+.left-button button{
+    background-color: rgb(230, 3, 3);
+    margin-top: 50px;
+    padding: 10px;
+    font-size: 20px;
+}
+.log-in {
+    display: flex;
+    margin-top: 30px;
+    gap: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+.span-login {
+    color: rgb(230, 3, 3);
+}
+
+
+/* Media Query*/
+
+@media only screen and (max-width: 600px)  {
+    .content{
+        flex-flow: column;
+        height: auto;
+        text-align: center;
+    }
+    .image-container{
+        width: 100%;
+        height: 200px;
+    }
+    .image-container img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .image-text2{
+        font-size: 15px;
+    }
+    .form-container{
+        width: 100%;
+        padding: 20px;
+    }
+    .form-right{
+        grid-template-columns: 1fr;
+    }
+    .form-title {
+        grid-column: 1;
+    }
+    .dummy-text{
+        width: auto;
+        margin-top: 30px;
+
+    }
+    .left-button{
+        padding: 10px 20px;
+    }
+    .remote-text{
+        padding: 20px 0;
+        margin: 0;
+    }
+    form{
+        flex-flow: column nowrap;
+        align-items: center;
+
+    }
+    .input{
+        width: 100%;
+    }
+    input{
+        height: 35px;
+        width: 100%;
+    }
+    .left-button,
+    .log-in{
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+    }
+    button{
+        margin-bottom: 0px;
+        width: 60vw;
+        padding: 10px 5px;
+    }
+
+}
